@@ -1,0 +1,60 @@
+id,question,reference,rag_answer,rag_correct,rag_faithful,rag_cited,agent_answer,agent_tools,agent_correct,agent_cited
+financebench_id_03029,What is the FY2018 capital expenditure amount (in USD millions) for 3M? Give a response to the question by relying on the details shown in the cash flow statement.,$1577.00,I don't know,False,False,False,"The capital expenditures reported by 3M for FY 2018 were **USD 27.00 million** (as shown in the cash‑flow statement of the 3M 10‑K 2018, p. 7).",get_financial_metric,False,True
+financebench_id_04672,Assume that you are a public equities analyst. Answer the following question by primarily using information that is shown in the balance sheet: what is the year end FY2018 net PPNE for 3M? Answer in USD billions.,$8.70,I don't know,False,True,False,"The year‑end FY2018 net property, plant, and equipment (PPNE) for 3M was **$8.738 billion** (8,738 million USD)【get_financial_metric】.",get_financial_metric,True,False
+financebench_id_00499,Is 3M a capital-intensive business based on FY2022 data?,"No, the company is managing its CAPEX and Fixed Assets pretty efficiently, which is evident from below key metrics:
+CAPEX/Revenue Ratio: 5.1%
+Fixed assets/Total Assets: 20%
+Return on Assets= 12.4%",I don't know,False,True,False,,get_financial_metric,False,False
+financebench_id_01226,"What drove operating margin change as of FY2022 for 3M? If operating margin is not a useful metric for a company like this, then please state that and explain why.","Operating Margin for 3M in FY2022 has decreased by 1.7% primarily due to: 
+-Decrease in gross Margin
+-mostly one-off charges including Combat Arms Earplugs litigation, impairment related to exiting PFAS manufacturing, costs related to exiting Russia and divestiture-related restructuring
+charges","Operating margin fell from 22.3% in 2021 to 20.8% in 2022, a decline of 1.5 percentage points. The drop was driven mainly by a 1.4 percentage point hit from net costs for significant litigation, a 2.4 percentage point negative impact from raw material costs, a 0.8 percentage point negative impact from foreign currency effects, and a 1.0 percentage point positive contribution from organic growth and productivity. These factors offset each other, resulting in the net margin decrease. Operating margin remains a useful metric for 3M because it reflects profitability relative to sales for a diversified manufacturer.",False,True,True,"**Operating‑margin change for 3M (FY 2022)**  
+
+| FY | Operating‑income margin | %‑point change vs FY 2021 |
+|----|------------------------|---------------------------|
+| 2022 | **20.8 %** | –1.5 pp (from 22.3 %) |
+
+**Key drivers of the decline**
+
+| Driver | How it affected the margin | Source |
+|--------|---------------------------|--------|
+| **Special‑item litigation costs** (PFAS‑related manufacturing exit, Combat Arms Earplugs litigation) | A $1.2 bn pre‑tax charge in Q2 2022 and a $0.8 bn charge in Q4 2022 increased operating expenses, pulling the margin down. | 3M 10‑K 2022, p. 30; p. 32 |
+| **Raw‑material and logistics cost increases** | Higher input and transportation costs raised the cost‑of‑sales percentage (56.2 % in 2022 vs 53.2 % in 2021), compressing margin. | 3M 10‑K 2022, p. 27 |
+| **Manufacturing productivity headwinds** | Production inefficiencies and shutdowns (e.g., Belgium operations) reduced operating‑income per dollar of sales. | 3M 10‑K 2022, p. 32 |
+| **Divestiture and restructuring costs** | The announced spin‑off of the Health‑Care business and related restructuring actions added costs that lowered the margin. | 3M 10‑K 2022, p. 32 |
+| **Positive pricing and spending discipline** | These factors partially offset the negative impacts, but not enough to maintain the 2021 level. | 3M 10‑K 2022, p. 21 |
+
+The table in the MD&A (p. 20) summarizes the net effect: a 1.4 pp drop in operating‑income margin attributable to special items, a 2.4 pp hit from raw‑material costs, and a 0.5 pp benefit from organic growth/productivity.
+
+**Is operating margin a useful metric for 3M?**  
+Yes. 3M is a diversified global manufacturer, and operating‑income margin remains a standard gauge of how efficiently it converts sales into operating profit after covering all operating costs. It captures the combined effect of pricing power, cost control, and the impact of one‑off items across its many business segments. However, because 3M’s segments (e.g., Safety & Industrial, Health Care, Electronics) have markedly different cost structures and margin profiles, analysts often supplement the overall margin with segment‑level operating‑income margins to get a clearer picture of performance drivers. Thus, while operating margin is useful, it should be interpreted alongside segment data for a complete assessment.","search_filings, get_financial_metric, search_filings, search_filings",False,True
+financebench_id_01865,"If we exclude the impact of M&A, which segment has dragged down 3M's overall growth in 2022?",The consumer segment shrunk by 0.9% organically.,I don't know,False,False,False,"ERROR Recursion limit of 12 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT",,False,False
+financebench_id_00807,"Does 3M have a reasonably healthy liquidity profile based on its quick ratio for Q2 of FY2023? If the quick ratio is not relevant to measure liquidity, please state that and explain why.","No. The quick ratio for 3M was 0.96 by Jun'23 close, which needs a bit of an improvement to touch the 1x mark",I don't know,False,True,False,"ERROR Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kk4tt8cwf6b9bqp59bbhad2h` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5584, Requested 2557. Please try again in 1.057499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",,False,False
+financebench_id_00941,Which debt securities are registered to trade on a national securities exchange under 3M's name as of Q2 of 2023?,"Following debt securities registered under 3M's name are listed to trade on the New York Stock Exchange:
+-1.500% Notes due 2026 (Trading Symbol: MMM26)
+-1.750% Notes due 2030 (Trading Symbol: MMM30)
+-1.500% Notes due 2031 (Trading Symbol: MMM31)",I don't know,False,True,False,"The 10‑Q for 3M covering the quarter ended June 30 2023 lists the following debt securities that are registered to trade on a national securities exchange (the New York Stock Exchange) under 3M’s name:
+
+| Debt security | Coupon | Maturity | Trading symbol | Exchange |
+|---------------|--------|----------|----------------|----------|
+| 1.500 % Notes due 2026 | 1.500 % | 2026 | MMM26 | New York Stock Exchange |
+| 1.750 % Notes due 2030 | 1.750 % | 2030 | MMM30 | New York Stock Exchange |
+| 1.500 % Notes due 2031 | 1.500 % | 2031 | MMM31 | New York Stock Exchange |
+
+These are the only debt securities listed as registered for trading on a national securities exchange in the Q2 2023 filing. (3M 10‑Q 2023, p. 1)","search_filings, search_filings, search_filings",True,True
+financebench_id_01858,Does 3M maintain a stable trend of dividend distribution?,"Yes, not only they distribute the dividends on a routine basis, 3M has also been increasing the per share dividend for consecutive 65 years","Yes, 3M has maintained a stable trend of dividend distribution, with 65 consecutive years of dividend increases.",True,True,True,"ERROR Error code: 400 - {'error': {'message': 'Tool call validation failed: tool call validation failed: parameters for tool search_filings did not match schema: errors: [`/year`: expected integer, but got null]', 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '{""name"": ""search_filings"", ""arguments"": {""company"":""3M"",""query"":""dividend distribution"",""year"":null}}'}}",,False,False
+financebench_id_04735,You are an investment banker and your only resource(s) to answer the following question is (are): the statement of financial position and the cash flow statement. Here's the question: what is the FY2015 operating cash flow ratio for Adobe? Operating cash flow ratio is defined as: cash from operations / total current liabilities. Round your answer to two decimal places.,0.66,I don't know,False,True,False,"The operating cash‑flow ratio for Adobe in FY 2015 is:
+
+\[
+\text{Operating cash‑flow ratio} = \frac{\text{Cash from operating activities}}{\text{Total current liabilities}}
+= \frac{1{,}469.50\ \text{million}}{2{,}213.556\ \text{million}}
+\approx 0.66
+\]
+
+**Rounded to two decimal places:** **0.66**
+
+*Sources:*
+- Adobe 10‑K 2015, cash from operating activities – $1,469.50 million (p. 51).  
+- Adobe 10‑K 2015, total current liabilities – $2,213.556 million (p. 59).","get_financial_metric, get_financial_metric, get_financial_metric, get_financial_metric, search_filings",True,True
+financebench_id_07507,What is Adobe's year-over-year change in unadjusted operating income from FY2015 to FY2016 (in units of percents and round to one decimal place)? Give a solution to the question by using the income statement.,65.4%,65.4%,True,True,True,"ERROR Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kk4tt8cwf6b9bqp59bbhad2h` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4534, Requested 3513. Please try again in 352.5ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",,False,False

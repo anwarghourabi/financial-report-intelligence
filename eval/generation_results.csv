@@ -1,0 +1,3 @@
+system,accuracy,faithfulness,citation_rate
+RAG (company + year given),0.2,0.8,0.3
+Agent (raw question),0.3,,0.4
