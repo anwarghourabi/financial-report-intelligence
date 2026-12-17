@@ -29,3 +29,4 @@ mcp==2.3.0
 # interface
 streamlit
 plotly
+pymupdf
